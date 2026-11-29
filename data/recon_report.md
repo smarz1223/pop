@@ -1,5 +1,5 @@
 # Pop Reconciliation: LIVE
-Updated 2026-11-28 19:03 UTC | Weeks entered: 11
+Updated 2026-11-29 19:28 UTC | Weeks entered: 11
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-11-28 19:03 UTC | Weeks entered: 11
 | MASON | 1135.02 | 1145.22 | -10 | 11 | PENDING |
 | DUANE | 1072.20 | 1120.10 | -48 | 11 | PENDING |
 | BUBBA | 1120.40 | 1129.62 | -9 | 12 | PENDING |
-| DOM | 1127.84 | 1101.14 | 27 | 0 | PENDING |
+| DOM | 1127.84 | 1171.14 | -43 | 12 | PENDING |
 | POPPY | 1100.76 | 1127.56 | -27 | 11 | PENDING |
 | JAMES | 1143.16 | 1211.80 | -69 | 12 | PENDING |
 | LITTLE DUANE | 1301.58 | 1330.28 | -29 | 12 | PENDING |

@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-11-28 19:03 UTC",
+ "updated": "2026-11-29 19:28 UTC",
  "weeks_entered": 11,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -91,9 +91,9 @@
   {
    "team": "DOM",
    "weekly_total": 1127.84,
-   "calculated": 1101.14,
-   "dst_pts_allowed": 27,
-   "dst_games": 0,
+   "calculated": 1171.14,
+   "dst_pts_allowed": -43,
+   "dst_games": 12,
    "check": "PENDING"
   },
   {
@@ -2958,23 +2958,23 @@
    },
    "DOM": {
     "raw": {
-     "Sacks": 0,
-     "Def INT": 0,
-     "Fum Rec": 0,
-     "Def TD": 0,
-     "Safety": 0,
-     "Blocked Kick": 0,
-     "Def Return TD": 0
+     "Sacks": 46.0,
+     "Def INT": 8.0,
+     "Fum Rec": 4.0,
+     "Def TD": 0.0,
+     "Safety": 0.0,
+     "Blocked Kick": 0.0,
+     "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 0.0,
-     "Def INT": 0.0,
-     "Fum Rec": 0.0,
+     "Sacks": 46.0,
+     "Def INT": 16.0,
+     "Fum Rec": 8.0,
      "Def TD": 0.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 27.0
+     "DST Pts Allowed": -43.0
     },
     "total": 27.0
    },
@@ -6313,6 +6313,28 @@
    }
   },
   {
+   "owner": "DOM",
+   "player": "Cowboys",
+   "nfl": "DAL",
+   "pos": "DEF",
+   "gp": 6,
+   "points": 36.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 22.0,
+    "Safety": 0.0,
+    "Def INT": 5.0,
+    "Fum Rec": 2.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 22.0,
+    "Def INT": 10.0,
+    "Fum Rec": 4.0
+   }
+  },
+  {
    "owner": "DUANE",
    "player": "Matthew Stafford",
    "nfl": "LAR",
@@ -6432,6 +6454,28 @@
     "Receptions": 7.5,
     "Rec Yds": 14.8,
     "Rec TD": 12.0
+   }
+  },
+  {
+   "owner": "DOM",
+   "player": "Lions",
+   "nfl": "DET",
+   "pos": "DEF",
+   "gp": 6,
+   "points": 34.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 24.0,
+    "Safety": 0.0,
+    "Def INT": 3.0,
+    "Fum Rec": 2.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 24.0,
+    "Def INT": 6.0,
+    "Fum Rec": 4.0
    }
   },
   {
