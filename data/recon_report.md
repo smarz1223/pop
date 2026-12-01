@@ -1,20 +1,20 @@
-# Pop Reconciliation: LIVE
-Updated 2026-12-01 00:13 UTC | Weeks entered: 11
+# Pop Reconciliation: PASS
+Updated 2026-12-01 15:55 UTC | Weeks entered: 12
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| STEVE | 1209.00 | 1318.04 | -109 | 12 | PENDING |
-| JACK | 1039.08 | 1108.42 | -69 | 12 | PENDING |
-| VINNY | 1337.08 | 1454.02 | -117 | 12 | PENDING |
-| LITTLE BUBS | 1153.44 | 1205.10 | -52 | 12 | PENDING |
-| LITTLE JAMES | 1086.58 | 1189.00 | -102 | 12 | PENDING |
-| MASON | 1135.02 | 1232.74 | -98 | 12 | PENDING |
-| DUANE | 1072.20 | 1184.12 | -112 | 12 | PENDING |
-| BUBBA | 1120.40 | 1179.42 | -59 | 12 | PENDING |
-| DOM | 1127.84 | 1233.74 | -106 | 12 | PENDING |
-| POPPY | 1100.76 | 1182.16 | -81 | 12 | PENDING |
-| JAMES | 1143.16 | 1232.90 | -90 | 12 | PENDING |
-| LITTLE DUANE | 1301.58 | 1381.42 | -80 | 12 | PENDING |
+| STEVE | 1346.04 | 1318.04 | 28 | 12 | PASS |
+| JACK | 1117.42 | 1108.42 | 9 | 12 | PASS |
+| VINNY | 1457.92 | 1455.92 | 2 | 12 | PASS |
+| LITTLE BUBS | 1245.80 | 1215.80 | 30 | 12 | PASS |
+| LITTLE JAMES | 1199.00 | 1189.00 | 10 | 12 | PASS |
+| MASON | 1241.74 | 1232.74 | 9 | 12 | PASS |
+| DUANE | 1230.72 | 1229.72 | 1 | 12 | PASS |
+| BUBBA | 1200.42 | 1179.42 | 21 | 12 | PASS |
+| DOM | 1218.74 | 1233.74 | -15 | 12 | PASS |
+| POPPY | 1185.16 | 1182.16 | 3 | 12 | PASS |
+| JAMES | 1248.90 | 1232.90 | 16 | 12 | PASS |
+| LITTLE DUANE | 1443.42 | 1423.42 | 20 | 12 | PASS |
 
 ## Flags
-- Game log shows 12 games but Weekly Scores has 11 weeks. Week in progress; reconciliation will settle once scores are entered.
+- None
