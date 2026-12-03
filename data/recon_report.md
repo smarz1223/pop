@@ -1,5 +1,5 @@
 # Pop Reconciliation: PASS
-Updated 2026-12-02 09:16 UTC | Weeks entered: 12
+Updated 2026-12-03 13:40 UTC | Weeks entered: 12
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
