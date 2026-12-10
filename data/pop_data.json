@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-08 22:31 UTC",
+ "updated": "2026-12-10 01:38 UTC",
  "weeks_entered": 13,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -6156,7 +6156,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Pittsburgh",
+   "player": "Steelers",
    "nfl": "PIT",
    "pos": "DEF",
    "gp": 8,
@@ -6709,7 +6709,7 @@
   },
   {
    "owner": "LITTLE JAMES",
-   "player": "Washington",
+   "player": "Commanders",
    "nfl": "WAS",
    "pos": "DEF",
    "gp": 6,
@@ -6813,7 +6813,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Chicago",
+   "player": "Bears",
    "nfl": "CHI",
    "pos": "DEF",
    "gp": 4,
@@ -6908,7 +6908,7 @@
   },
   {
    "owner": "DOM",
-   "player": "Dallas",
+   "player": "Cowboys",
    "nfl": "DAL",
    "pos": "DEF",
    "gp": 7,
@@ -6957,7 +6957,7 @@
   },
   {
    "owner": "LITTLE JAMES",
-   "player": "Houston",
+   "player": "Texans",
    "nfl": "HOU",
    "pos": "DEF",
    "gp": 7,
@@ -7052,7 +7052,7 @@
   },
   {
    "owner": "DOM",
-   "player": "Detroit",
+   "player": "Lions",
    "nfl": "DET",
    "pos": "DEF",
    "gp": 6,
@@ -9820,7 +9820,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Cleveland",
+   "player": "Browns",
    "nfl": "CLE",
    "pos": "DEF",
    "gp": 1,
