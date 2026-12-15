@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-15 18:51 UTC",
+ "updated": "2026-12-15 20:10 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -6230,7 +6230,7 @@
   },
   {
    "owner": "LITTLE BUBS",
-   "player": "Seattle",
+   "player": "Seahawks",
    "nfl": "SEA",
    "pos": "DEF",
    "gp": 11,
@@ -6510,7 +6510,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Pittsburgh",
+   "player": "Steelers",
    "nfl": "PIT",
    "pos": "DEF",
    "gp": 8,
@@ -6641,7 +6641,7 @@
   },
   {
    "owner": "JACK",
-   "player": "New England",
+   "player": "Patriots",
    "nfl": "NE",
    "pos": "DEF",
    "gp": 10,
@@ -7045,7 +7045,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Chicago",
+   "player": "Bears",
    "nfl": "CHI",
    "pos": "DEF",
    "gp": 5,
@@ -7140,7 +7140,7 @@
   },
   {
    "owner": "DOM",
-   "player": "Detroit",
+   "player": "Lions",
    "nfl": "DET",
    "pos": "DEF",
    "gp": 7,
@@ -7162,7 +7162,7 @@
   },
   {
    "owner": "DOM",
-   "player": "Dallas",
+   "player": "Cowboys",
    "nfl": "DAL",
    "pos": "DEF",
    "gp": 7,
@@ -7184,7 +7184,7 @@
   },
   {
    "owner": "POPPY",
-   "player": "San Francisco",
+   "player": "49ers",
    "nfl": "SF",
    "pos": "DEF",
    "gp": 4,
@@ -7451,7 +7451,7 @@
   },
   {
    "owner": "JACK",
-   "player": "Pittsburgh",
+   "player": "Steelers",
    "nfl": "PIT",
    "pos": "DEF",
    "gp": 4,
@@ -7699,7 +7699,7 @@
   },
   {
    "owner": "POPPY",
-   "player": "Philadelphia",
+   "player": "Eagles",
    "nfl": "PHI",
    "pos": "DEF",
    "gp": 9,
@@ -9683,7 +9683,7 @@
   },
   {
    "owner": "POPPY",
-   "player": "Green Bay",
+   "player": "Packers",
    "nfl": "GB",
    "pos": "DEF",
    "gp": 1,
@@ -9901,7 +9901,7 @@
   },
   {
    "owner": "LITTLE BUBS",
-   "player": "Houston",
+   "player": "Texans",
    "nfl": "HOU",
    "pos": "DEF",
    "gp": 2,
@@ -10085,7 +10085,7 @@
   },
   {
    "owner": "LITTLE BUBS",
-   "player": "Kansas City",
+   "player": "Chiefs",
    "nfl": "KC",
    "pos": "DEF",
    "gp": 1,
@@ -10126,7 +10126,7 @@
   },
   {
    "owner": "LITTLE DUANE",
-   "player": "Cleveland",
+   "player": "Browns",
    "nfl": "CLE",
    "pos": "DEF",
    "gp": 1,
