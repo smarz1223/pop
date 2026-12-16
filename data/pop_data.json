@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-16 05:07 UTC",
+ "updated": "2026-12-16 20:23 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -5593,7 +5593,7 @@
   },
   {
    "owner": "LITTLE BUBS",
-   "player": "Ollie Gordon IID",
+   "player": "Ollie Gordon IIQ",
    "nfl": "MIA",
    "pos": "RB",
    "gp": 8,
@@ -6870,7 +6870,7 @@
   },
   {
    "owner": "LITTLE JAMES",
-   "player": "Washington",
+   "player": "Commanders",
    "nfl": "WAS",
    "pos": "DEF",
    "gp": 7,
@@ -6893,7 +6893,7 @@
   },
   {
    "owner": "BUBBA",
-   "player": "Los Angeles",
+   "player": "Rams",
    "nfl": "LAR",
    "pos": "DEF",
    "gp": 10,
@@ -7304,7 +7304,7 @@
   },
   {
    "owner": "LITTLE JAMES",
-   "player": "Houston",
+   "player": "Texans",
    "nfl": "HOU",
    "pos": "DEF",
    "gp": 7,
@@ -7556,7 +7556,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Jacksonville",
+   "player": "Jaguars",
    "nfl": "JAX",
    "pos": "DEF",
    "gp": 5,
@@ -7958,7 +7958,7 @@
   },
   {
    "owner": "BUBBA",
-   "player": "Denver",
+   "player": "Broncos",
    "nfl": "DEN",
    "pos": "DEF",
    "gp": 4,
@@ -8115,7 +8115,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Tampa Bay",
+   "player": "Buccaneers",
    "nfl": "TB",
    "pos": "DEF",
    "gp": 3,
@@ -9640,7 +9640,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Dallas",
+   "player": "Cowboys",
    "nfl": "DAL",
    "pos": "DEF",
    "gp": 2,
@@ -9661,7 +9661,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Buffalo",
+   "player": "Bills",
    "nfl": "BUF",
    "pos": "DEF",
    "gp": 1,
@@ -10265,7 +10265,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Green Bay",
+   "player": "Packers",
    "nfl": "GB",
    "pos": "DEF",
    "gp": 1,
@@ -10285,7 +10285,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "Indianapolis",
+   "player": "Colts",
    "nfl": "IND",
    "pos": "DEF",
    "gp": 1,
@@ -10305,7 +10305,7 @@
   },
   {
    "owner": "VINNY",
-   "player": "New York",
+   "player": "Jets",
    "nfl": "NYJ",
    "pos": "DEF",
    "gp": 1,
