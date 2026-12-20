@@ -1,23 +1,29 @@
 # Pop Reconciliation: FAIL
-Updated 2026-12-19 15:59 UTC | Weeks entered: 14
+Updated 2026-12-20 16:16 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
 | STEVE | 1530.98 | 1497.98 | 33 | 14 | PASS |
 | JACK | 1290.54 | 1304.74 | -14 | 14 | FAIL |
-| VINNY | 1689.14 | 1684.14 | 5 | 14 | PASS |
-| LITTLE BUBS | 1468.02 | 1437.02 | 31 | 14 | PASS |
-| LITTLE JAMES | 1383.86 | 1397.56 | -14 | 14 | FAIL |
-| MASON | 1464.12 | 1460.52 | 4 | 14 | FAIL |
-| DUANE | 1417.68 | 1421.68 | -4 | 14 | PASS |
-| BUBBA | 1429.86 | 1404.86 | 25 | 14 | PASS |
-| DOM | 1382.58 | 1401.58 | -19 | 14 | PASS |
-| POPPY | 1425.66 | 1457.74 | -32 | 15 | FAIL |
-| JAMES | 1429.12 | 1417.12 | 12 | 14 | PASS |
-| LITTLE DUANE | 1664.80 | 1640.80 | 24 | 14 | PASS |
+| VINNY | 1689.14 | 1735.88 | -47 | 14 | FAIL |
+| LITTLE BUBS | 1468.02 | 1443.02 | 25 | 15 | PASS |
+| LITTLE JAMES | 1383.86 | 1406.56 | -23 | 14 | FAIL |
+| MASON | 1464.12 | 1475.52 | -11 | 14 | FAIL |
+| DUANE | 1417.68 | 1439.58 | -22 | 14 | FAIL |
+| BUBBA | 1429.86 | 1438.36 | -8 | 14 | FAIL |
+| DOM | 1382.58 | 1433.62 | -51 | 14 | FAIL |
+| POPPY | 1425.66 | 1474.34 | -49 | 15 | FAIL |
+| JAMES | 1429.12 | 1428.72 | 0 | 15 | FAIL |
+| LITTLE DUANE | 1664.80 | 1673.00 | -8 | 15 | FAIL |
 
 ## Flags
 - JACK: residual -14.20 is not a valid DST points-allowed total for 14 DST games
-- LITTLE JAMES: residual -13.70 is not a valid DST points-allowed total for 14 DST games
-- MASON: residual 3.60 is not a valid DST points-allowed total for 14 DST games
-- POPPY: residual -32.08 is not a valid DST points-allowed total for 15 DST games
+- VINNY: residual -46.74 is not a valid DST points-allowed total for 14 DST games
+- LITTLE JAMES: residual -22.70 is not a valid DST points-allowed total for 14 DST games
+- MASON: residual -11.40 is not a valid DST points-allowed total for 14 DST games
+- DUANE: residual -21.90 is not a valid DST points-allowed total for 14 DST games
+- BUBBA: residual -8.50 is not a valid DST points-allowed total for 14 DST games
+- DOM: residual -51.04 is not a valid DST points-allowed total for 14 DST games
+- POPPY: residual -48.68 is not a valid DST points-allowed total for 15 DST games
+- JAMES: residual 0.40 is not a valid DST points-allowed total for 15 DST games
+- LITTLE DUANE: residual -8.20 is not a valid DST points-allowed total for 15 DST games
