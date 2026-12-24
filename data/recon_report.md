@@ -1,5 +1,5 @@
 # Pop Reconciliation: FAIL
-Updated 2026-12-23 18:02 UTC | Weeks entered: 14
+Updated 2026-12-24 17:52 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
