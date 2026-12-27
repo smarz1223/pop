@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-26 16:56 UTC",
+ "updated": "2026-12-27 17:27 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -27,16 +27,16 @@
   {
    "team": "STEVE",
    "weekly_total": 1530.98,
-   "calculated": 1625.74,
-   "dst_pts_allowed": -95,
-   "dst_games": 15,
+   "calculated": 1658.56,
+   "dst_pts_allowed": -128,
+   "dst_games": 16,
    "check": "PENDING"
   },
   {
    "team": "JACK",
    "weekly_total": 1290.54,
-   "calculated": 1387.62,
-   "dst_pts_allowed": -97,
+   "calculated": 1423.6,
+   "dst_pts_allowed": -133,
    "dst_games": 15,
    "check": "PENDING"
   },
@@ -59,9 +59,9 @@
   {
    "team": "LITTLE JAMES",
    "weekly_total": 1383.86,
-   "calculated": 1492.34,
-   "dst_pts_allowed": -108,
-   "dst_games": 15,
+   "calculated": 1517.34,
+   "dst_pts_allowed": -133,
+   "dst_games": 16,
    "check": "PENDING"
   },
   {
@@ -75,24 +75,24 @@
   {
    "team": "DUANE",
    "weekly_total": 1417.68,
-   "calculated": 1503.32,
-   "dst_pts_allowed": -86,
+   "calculated": 1548.02,
+   "dst_pts_allowed": -130,
    "dst_games": 15,
    "check": "PENDING"
   },
   {
    "team": "BUBBA",
    "weekly_total": 1429.86,
-   "calculated": 1575.26,
-   "dst_pts_allowed": -145,
+   "calculated": 1594.26,
+   "dst_pts_allowed": -164,
    "dst_games": 15,
    "check": "PENDING"
   },
   {
    "team": "DOM",
    "weekly_total": 1382.58,
-   "calculated": 1550.22,
-   "dst_pts_allowed": -168,
+   "calculated": 1565.92,
+   "dst_pts_allowed": -183,
    "dst_games": 15,
    "check": "PENDING"
   },
@@ -107,8 +107,8 @@
   {
    "team": "JAMES",
    "weekly_total": 1429.12,
-   "calculated": 1483.34,
-   "dst_pts_allowed": -54,
+   "calculated": 1490.94,
+   "dst_pts_allowed": -62,
    "dst_games": 16,
    "check": "PENDING"
   },
@@ -2376,29 +2376,29 @@
   "Passing": {
    "STEVE": {
     "raw": {
-     "Pass Yds": 2996.0,
-     "Pass TD": 21.0,
-     "Pass INT": 11.0
+     "Pass Yds": 3199.0,
+     "Pass TD": 22.0,
+     "Pass INT": 15.0
     },
     "pts": {
-     "Pass Yds": 119.84,
-     "Pass TD": 84.0,
-     "Pass INT": -11.0
+     "Pass Yds": 127.96,
+     "Pass TD": 88.0,
+     "Pass INT": -15.0
     },
-    "total": 192.84
+    "total": 200.96
    },
    "JACK": {
     "raw": {
-     "Pass Yds": 4123.0,
-     "Pass TD": 32.0,
+     "Pass Yds": 4240.0,
+     "Pass TD": 36.0,
      "Pass INT": 8.0
     },
     "pts": {
-     "Pass Yds": 164.92,
-     "Pass TD": 128.0,
+     "Pass Yds": 169.6,
+     "Pass TD": 144.0,
      "Pass INT": -8.0
     },
-    "total": 284.92
+    "total": 305.6
    },
    "VINNY": {
     "raw": {
@@ -2534,25 +2534,25 @@
   "Rushing": {
    "STEVE": {
     "raw": {
-     "Rush Yds": 2678.0,
-     "Rush TD": 16.0
+     "Rush Yds": 2761.0,
+     "Rush TD": 17.0
     },
     "pts": {
-     "Rush Yds": 267.8,
-     "Rush TD": 96.0
+     "Rush Yds": 276.1,
+     "Rush TD": 102.0
     },
-    "total": 363.8
+    "total": 378.1
    },
    "JACK": {
     "raw": {
-     "Rush Yds": 1056.0,
+     "Rush Yds": 1073.0,
      "Rush TD": 10.0
     },
     "pts": {
-     "Rush Yds": 105.6,
+     "Rush Yds": 107.3,
      "Rush TD": 60.0
     },
-    "total": 165.6
+    "total": 167.3
    },
    "VINNY": {
     "raw": {
@@ -2600,25 +2600,25 @@
    },
    "DUANE": {
     "raw": {
-     "Rush Yds": 2391.0,
-     "Rush TD": 19.0
+     "Rush Yds": 2590.0,
+     "Rush TD": 20.0
     },
     "pts": {
-     "Rush Yds": 239.1,
-     "Rush TD": 114.0
+     "Rush Yds": 259.0,
+     "Rush TD": 120.0
     },
-    "total": 353.1
+    "total": 379.0
    },
    "BUBBA": {
     "raw": {
-     "Rush Yds": 3080.0,
-     "Rush TD": 31.0
+     "Rush Yds": 3142.0,
+     "Rush TD": 32.0
     },
     "pts": {
-     "Rush Yds": 308.0,
-     "Rush TD": 186.0
+     "Rush Yds": 314.2,
+     "Rush TD": 192.0
     },
-    "total": 494.0
+    "total": 506.2
    },
    "DOM": {
     "raw": {
@@ -2668,29 +2668,29 @@
   "Receiving": {
    "STEVE": {
     "raw": {
-     "Receptions": 387.0,
-     "Rec Yds": 4596.0,
+     "Receptions": 393.0,
+     "Rec Yds": 4650.0,
      "Rec TD": 30.0
     },
     "pts": {
-     "Receptions": 193.5,
-     "Rec Yds": 459.6,
+     "Receptions": 196.5,
+     "Rec Yds": 465.0,
      "Rec TD": 180.0
     },
-    "total": 833.1
+    "total": 841.5
    },
    "JACK": {
     "raw": {
-     "Receptions": 340.0,
-     "Rec Yds": 3901.0,
-     "Rec TD": 30.0
+     "Receptions": 346.0,
+     "Rec Yds": 3947.0,
+     "Rec TD": 31.0
     },
     "pts": {
-     "Receptions": 170.0,
-     "Rec Yds": 390.1,
-     "Rec TD": 180.0
+     "Receptions": 173.0,
+     "Rec Yds": 394.7,
+     "Rec TD": 186.0
     },
-    "total": 740.1
+    "total": 753.7
    },
    "VINNY": {
     "raw": {
@@ -2720,16 +2720,16 @@
    },
    "LITTLE JAMES": {
     "raw": {
-     "Receptions": 310.0,
-     "Rec Yds": 3365.0,
-     "Rec TD": 21.0
+     "Receptions": 318.0,
+     "Rec Yds": 3455.0,
+     "Rec TD": 22.0
     },
     "pts": {
-     "Receptions": 155.0,
-     "Rec Yds": 336.5,
-     "Rec TD": 126.0
+     "Receptions": 159.0,
+     "Rec Yds": 345.5,
+     "Rec TD": 132.0
     },
-    "total": 617.5
+    "total": 636.5
    },
    "MASON": {
     "raw": {
@@ -2746,42 +2746,42 @@
    },
    "DUANE": {
     "raw": {
-     "Receptions": 362.0,
-     "Rec Yds": 3909.0,
+     "Receptions": 366.0,
+     "Rec Yds": 3947.0,
      "Rec TD": 26.0
     },
     "pts": {
-     "Receptions": 181.0,
-     "Rec Yds": 390.9,
+     "Receptions": 183.0,
+     "Rec Yds": 394.7,
      "Rec TD": 156.0
     },
-    "total": 727.9
+    "total": 733.7
    },
    "BUBBA": {
     "raw": {
-     "Receptions": 321.0,
-     "Rec Yds": 3288.0,
+     "Receptions": 322.0,
+     "Rec Yds": 3291.0,
      "Rec TD": 25.0
     },
     "pts": {
-     "Receptions": 160.5,
-     "Rec Yds": 328.8,
+     "Receptions": 161.0,
+     "Rec Yds": 329.1,
      "Rec TD": 150.0
     },
-    "total": 639.3
+    "total": 640.1
    },
    "DOM": {
     "raw": {
-     "Receptions": 391.0,
-     "Rec Yds": 4466.0,
-     "Rec TD": 24.0
+     "Receptions": 398.0,
+     "Rec Yds": 4528.0,
+     "Rec TD": 25.0
     },
     "pts": {
-     "Receptions": 195.5,
-     "Rec Yds": 446.6,
-     "Rec TD": 144.0
+     "Receptions": 199.0,
+     "Rec Yds": 452.8,
+     "Rec TD": 150.0
     },
-    "total": 786.1
+    "total": 801.8
    },
    "POPPY": {
     "raw": {
@@ -2798,16 +2798,16 @@
    },
    "JAMES": {
     "raw": {
-     "Receptions": 335.0,
-     "Rec Yds": 4255.0,
-     "Rec TD": 23.0
+     "Receptions": 336.0,
+     "Rec Yds": 4266.0,
+     "Rec TD": 24.0
     },
     "pts": {
-     "Receptions": 167.5,
-     "Rec Yds": 425.5,
-     "Rec TD": 138.0
+     "Receptions": 168.0,
+     "Rec Yds": 426.6,
+     "Rec TD": 144.0
     },
-    "total": 731.0
+    "total": 738.6
    },
    "LITTLE DUANE": {
     "raw": {
@@ -2828,14 +2828,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 1.0,
-     "Fumbles Lost": 8.0
+     "Fumbles Lost": 10.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 2.0,
-     "Fumbles Lost": -16.0
+     "Fumbles Lost": -20.0
     },
-    "total": -14.0
+    "total": -18.0
    },
    "JACK": {
     "raw": {
@@ -3100,20 +3100,20 @@
     "raw": {
      "FG 0-19": 1.0,
      "FG 20-29": 3.0,
-     "FG 30-39": 3.0,
+     "FG 30-39": 4.0,
      "FG 40-49": 6.0,
-     "FG 50+": 6.0,
-     "PAT": 42.0
+     "FG 50+": 7.0,
+     "PAT": 47.0
     },
     "pts": {
      "FG 0-19": 3.0,
      "FG 20-29": 9.0,
-     "FG 30-39": 9.0,
+     "FG 30-39": 12.0,
      "FG 40-49": 24.0,
-     "FG 50+": 30.0,
-     "PAT": 42.0
+     "FG 50+": 35.0,
+     "PAT": 47.0
     },
-    "total": 117.0
+    "total": 130.0
    },
    "BUBBA": {
     "raw": {
@@ -3121,18 +3121,18 @@
      "FG 20-29": 6.0,
      "FG 30-39": 5.0,
      "FG 40-49": 11.0,
-     "FG 50+": 4.0,
-     "PAT": 35.0
+     "FG 50+": 5.0,
+     "PAT": 36.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 18.0,
      "FG 30-39": 15.0,
      "FG 40-49": 44.0,
-     "FG 50+": 20.0,
-     "PAT": 35.0
+     "FG 50+": 25.0,
+     "PAT": 36.0
     },
-    "total": 132.0
+    "total": 138.0
    },
    "DOM": {
     "raw": {
@@ -3214,25 +3214,25 @@
   "Defense": {
    "STEVE": {
     "raw": {
-     "Sacks": 45.0,
+     "Sacks": 49.0,
      "Def INT": 15.0,
      "Fum Rec": 7.0,
      "Def TD": 0.0,
      "Safety": 0.0,
-     "Blocked Kick": 0.0,
+     "Blocked Kick": 1.0,
      "Def Return TD": 1.0
     },
     "pts": {
-     "Sacks": 45.0,
+     "Sacks": 49.0,
      "Def INT": 30.0,
      "Fum Rec": 14.0,
      "Def TD": 0.0,
      "Safety": 0.0,
-     "Blocked Kick": 0.0,
+     "Blocked Kick": 2.0,
      "Def Return TD": 6.0,
-     "DST Pts Allowed": -95.0
+     "DST Pts Allowed": -128.0
     },
-    "total": 0.0
+    "total": -27.0
    },
    "JACK": {
     "raw": {
@@ -3252,9 +3252,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -97.0
+     "DST Pts Allowed": -133.0
     },
-    "total": -6.0
+    "total": -42.0
    },
    "VINNY": {
     "raw": {
@@ -3302,25 +3302,25 @@
    },
    "LITTLE JAMES": {
     "raw": {
-     "Sacks": 36.0,
-     "Def INT": 12.0,
-     "Fum Rec": 9.0,
+     "Sacks": 38.0,
+     "Def INT": 13.0,
+     "Fum Rec": 10.0,
      "Def TD": 2.0,
      "Safety": 0.0,
      "Blocked Kick": 1.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 36.0,
-     "Def INT": 24.0,
-     "Fum Rec": 18.0,
+     "Sacks": 38.0,
+     "Def INT": 26.0,
+     "Fum Rec": 20.0,
      "Def TD": 12.0,
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -108.0
+     "DST Pts Allowed": -133.0
     },
-    "total": -16.0
+    "total": -35.0
    },
    "MASON": {
     "raw": {
@@ -3362,9 +3362,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 6.0,
-     "DST Pts Allowed": -86.0
+     "DST Pts Allowed": -130.0
     },
-    "total": -7.0
+    "total": -51.0
    },
    "BUBBA": {
     "raw": {
@@ -3384,9 +3384,9 @@
      "Safety": 2.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -145.0
+     "DST Pts Allowed": -164.0
     },
-    "total": -70.0
+    "total": -89.0
    },
    "DOM": {
     "raw": {
@@ -3406,9 +3406,9 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -168.0
+     "DST Pts Allowed": -183.0
     },
-    "total": -76.0
+    "total": -91.0
    },
    "POPPY": {
     "raw": {
@@ -3450,9 +3450,9 @@
      "Safety": 0.0,
      "Blocked Kick": 2.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -54.0
+     "DST Pts Allowed": -62.0
     },
-    "total": 21.0
+    "total": 13.0
    },
    "LITTLE DUANE": {
     "raw": {
@@ -3480,20 +3480,20 @@
  },
  "positions": {
   "STEVE": {
-   "QB": 230.88,
+   "QB": 251.3,
    "RB": 564.6,
    "WR": 473.66,
-   "TE": 106.6,
+   "TE": 113.0,
    "K": 155.0,
-   "DEF": 0.0
+   "DEF": -27.0
   },
   "JACK": {
-   "QB": 324.92,
-   "RB": 208.4,
-   "WR": 466.5,
+   "QB": 346.4,
+   "RB": 211.4,
+   "WR": 478.0,
    "TE": 184.8,
    "K": 112.0,
-   "DEF": -6.0
+   "DEF": -42.0
   },
   "VINNY": {
    "QB": 381.62,
@@ -3514,10 +3514,10 @@
   "LITTLE JAMES": {
    "QB": 250.14,
    "RB": 549.9,
-   "WR": 242.5,
-   "TE": 199.8,
+   "WR": 243.7,
+   "TE": 217.6,
    "K": 158.0,
-   "DEF": -16.0
+   "DEF": -35.0
   },
   "MASON": {
    "QB": 268.48,
@@ -3529,27 +3529,27 @@
   },
   "DUANE": {
    "QB": 259.56,
-   "RB": 409.7,
+   "RB": 441.4,
    "WR": 507.86,
    "TE": 130.2,
-   "K": 117.0,
-   "DEF": -7.0
+   "K": 130.0,
+   "DEF": -51.0
   },
   "BUBBA": {
    "QB": 301.76,
-   "RB": 622.4,
+   "RB": 635.4,
    "WR": 356.2,
    "TE": 87.9,
-   "K": 132.0,
-   "DEF": -70.0
+   "K": 138.0,
+   "DEF": -89.0
   },
   "DOM": {
    "QB": 311.12,
    "RB": 349.5,
-   "WR": 551.9,
+   "WR": 567.6,
    "TE": 94.7,
    "K": 151.0,
-   "DEF": -76.0
+   "DEF": -91.0
   },
   "POPPY": {
    "QB": 307.44,
@@ -3563,9 +3563,9 @@
    "QB": 302.34,
    "RB": 306.8,
    "WR": 580.1,
-   "TE": 75.1,
+   "TE": 82.7,
    "K": 144.0,
-   "DEF": 21.0
+   "DEF": 13.0
   },
   "LITTLE DUANE": {
    "QB": 269.34,
@@ -3639,6 +3639,35 @@
    }
   },
   {
+   "owner": "JACK",
+   "player": "Joe Burrow",
+   "nfl": "CIN",
+   "pos": "QB",
+   "gp": 15,
+   "points": 341.92,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 4133.0,
+    "Pass TD": 36.0,
+    "Pass INT": 8.0,
+    "Rush Yds": 146.0,
+    "Rush TD": 5.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 165.32,
+    "Pass TD": 144.0,
+    "Pass INT": -8.0,
+    "Rush Yds": 14.6,
+    "Rush TD": 30.0,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
    "owner": "MASON",
    "player": "Jaxon Smith-Njigba",
    "nfl": "SEA",
@@ -3664,35 +3693,6 @@
     "Receptions": 54.5,
     "Rec Yds": 173.4,
     "Rec TD": 96.0
-   }
-  },
-  {
-   "owner": "JACK",
-   "player": "Joe Burrow",
-   "nfl": "CIN",
-   "pos": "QB",
-   "gp": 14,
-   "points": 320.44,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 4016.0,
-    "Pass TD": 32.0,
-    "Pass INT": 8.0,
-    "Rush Yds": 138.0,
-    "Rush TD": 5.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 160.64,
-    "Pass TD": 128.0,
-    "Pass INT": -8.0,
-    "Rush Yds": 13.8,
-    "Rush TD": 30.0,
-    "Fumbles Lost": -4.0
    }
   },
   {
@@ -3872,6 +3872,32 @@
    }
   },
   {
+   "owner": "JACK",
+   "player": "Ja'Marr Chase",
+   "nfl": "CIN",
+   "pos": "WR",
+   "gp": 15,
+   "points": 238.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 103.0,
+    "Rec Yds": 1327.0,
+    "Rec TD": 9.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 51.5,
+    "Rec Yds": 132.7,
+    "Rec TD": 54.0
+   }
+  },
+  {
    "owner": "DOM",
    "player": "Caleb Williams",
    "nfl": "CHI",
@@ -3929,32 +3955,6 @@
     "Receptions": 16.5,
     "Rec Yds": 23.3,
     "Rec TD": 24.0
-   }
-  },
-  {
-   "owner": "JACK",
-   "player": "Ja'Marr Chase",
-   "nfl": "CIN",
-   "pos": "WR",
-   "gp": 14,
-   "points": 226.7,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 98.0,
-    "Rec Yds": 1297.0,
-    "Rec TD": 8.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 49.0,
-    "Rec Yds": 129.7,
-    "Rec TD": 48.0
    }
   },
   {
@@ -4296,6 +4296,32 @@
    }
   },
   {
+   "owner": "DOM",
+   "player": "Tee Higgins",
+   "nfl": "CIN",
+   "pos": "WR",
+   "gp": 13,
+   "points": 187.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 65.0,
+    "Rec Yds": 1012.0,
+    "Rec TD": 9.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 32.5,
+    "Rec Yds": 101.2,
+    "Rec TD": 54.0
+   }
+  },
+  {
    "owner": "STEVE",
    "player": "Ashton Jeanty",
    "nfl": "LV",
@@ -4355,28 +4381,31 @@
   },
   {
    "owner": "DOM",
-   "player": "Tee Higgins",
-   "nfl": "CIN",
+   "player": "Justin Jefferson",
+   "nfl": "MIN",
    "pos": "WR",
-   "gp": 12,
-   "points": 180.9,
+   "gp": 15,
+   "points": 183.7,
    "stats": {
-    "2-Pt Conv": 0.0,
+    "2-Pt Conv": 1.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 0.0,
+    "Rush Yds": -10.0,
     "Rush TD": 0.0,
-    "Receptions": 64.0,
-    "Rec Yds": 1009.0,
-    "Rec TD": 8.0,
+    "Receptions": 89.0,
+    "Rec Yds": 1042.0,
+    "Rec TD": 6.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 0.0
+    "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Receptions": 32.0,
-    "Rec Yds": 100.9,
-    "Rec TD": 48.0
+    "Rush Yds": -1.0,
+    "Receptions": 44.5,
+    "Rec Yds": 104.2,
+    "Rec TD": 36.0,
+    "2-Pt Conv": 2.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -4404,35 +4433,6 @@
     "Receptions": 51.0,
     "Rec Yds": 89.1,
     "Rec TD": 42.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "DOM",
-   "player": "Justin Jefferson",
-   "nfl": "MIN",
-   "pos": "WR",
-   "gp": 14,
-   "points": 174.8,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": -10.0,
-    "Rush TD": 0.0,
-    "Receptions": 83.0,
-    "Rec Yds": 983.0,
-    "Rec TD": 6.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": -1.0,
-    "Receptions": 41.5,
-    "Rec Yds": 98.3,
-    "Rec TD": 36.0,
-    "2-Pt Conv": 2.0,
     "Fumbles Lost": -2.0
    }
   },
@@ -5238,6 +5238,35 @@
    }
   },
   {
+   "owner": "DUANE",
+   "player": "Aaron Jones Sr.",
+   "nfl": "MIN",
+   "pos": "RB",
+   "gp": 11,
+   "points": 124.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 601.0,
+    "Rush TD": 4.0,
+    "Receptions": 30.0,
+    "Rec Yds": 213.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 60.1,
+    "Rush TD": 24.0,
+    "Receptions": 15.0,
+    "Rec Yds": 21.3,
+    "Rec TD": 6.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
    "owner": "JACK",
    "player": "Mike Evans",
    "nfl": "SF",
@@ -5347,35 +5376,6 @@
     "Receptions": 9.5,
     "Rec Yds": 14.9,
     "Fumbles Lost": -4.0
-   }
-  },
-  {
-   "owner": "DUANE",
-   "player": "Aaron Jones Sr.",
-   "nfl": "MIN",
-   "pos": "RB",
-   "gp": 10,
-   "points": 113.4,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 530.0,
-    "Rush TD": 4.0,
-    "Receptions": 27.0,
-    "Rec Yds": 189.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 53.0,
-    "Rush TD": 24.0,
-    "Receptions": 13.5,
-    "Rec Yds": 18.9,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -2.0
    }
   },
   {
@@ -5492,8 +5492,8 @@
    "player": "Stefon Diggs",
    "nfl": "WAS",
    "pos": "WR",
-   "gp": 11,
-   "points": 103.5,
+   "gp": 12,
+   "points": 104.7,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -5501,15 +5501,15 @@
     "Pass INT": 0.0,
     "Rush Yds": 0.0,
     "Rush TD": 0.0,
-    "Receptions": 49.0,
-    "Rec Yds": 550.0,
+    "Receptions": 50.0,
+    "Rec Yds": 557.0,
     "Rec TD": 4.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Receptions": 24.5,
-    "Rec Yds": 55.0,
+    "Receptions": 25.0,
+    "Rec Yds": 55.7,
     "Rec TD": 24.0
    }
   },
@@ -5539,6 +5539,64 @@
     "Receptions": 7.5,
     "Rec Yds": 9.4,
     "Fumbles Lost": -6.0
+   }
+  },
+  {
+   "owner": "BUBBA",
+   "player": "Jonathan Taylor",
+   "nfl": "IND",
+   "pos": "RB",
+   "gp": 8,
+   "points": 100.6,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 491.0,
+    "Rush TD": 3.0,
+    "Receptions": 28.0,
+    "Rec Yds": 175.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 49.1,
+    "Rush TD": 18.0,
+    "Receptions": 14.0,
+    "Rec Yds": 17.5,
+    "Rec TD": 6.0,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "LITTLE JAMES",
+   "player": "Tyler Warren",
+   "nfl": "IND",
+   "pos": "TE",
+   "gp": 9,
+   "points": 95.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 6.0,
+    "Rush TD": 1.0,
+    "Receptions": 54.0,
+    "Rec Yds": 458.0,
+    "Rec TD": 3.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.6,
+    "Rush TD": 6.0,
+    "Receptions": 27.0,
+    "Rec Yds": 45.8,
+    "Rec TD": 18.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -5654,35 +5712,6 @@
   },
   {
    "owner": "BUBBA",
-   "player": "Jonathan Taylor",
-   "nfl": "IND",
-   "pos": "RB",
-   "gp": 7,
-   "points": 87.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 429.0,
-    "Rush TD": 2.0,
-    "Receptions": 27.0,
-    "Rec Yds": 172.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 42.9,
-    "Rush TD": 12.0,
-    "Receptions": 13.5,
-    "Rec Yds": 17.2,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
-   "owner": "BUBBA",
    "player": "Tucker Kraft",
    "nfl": "GB",
    "pos": "TE",
@@ -5789,6 +5818,30 @@
     "Rush TD": 12.0,
     "Receptions": 7.0,
     "Rec Yds": 7.9
+   }
+  },
+  {
+   "owner": "DUANE",
+   "player": "Evan McPherson",
+   "nfl": "CIN",
+   "pos": "K",
+   "gp": 8,
+   "points": 83.0,
+   "stats": {
+    "FG 0-19": 1.0,
+    "FG 20-29": 1.0,
+    "FG 30-39": 3.0,
+    "FG 40-49": 5.0,
+    "FG 50+": 5.0,
+    "PAT": 23.0
+   },
+   "pts_by_cat": {
+    "FG 0-19": 3.0,
+    "FG 20-29": 3.0,
+    "FG 30-39": 9.0,
+    "FG 40-49": 20.0,
+    "FG 50+": 25.0,
+    "PAT": 23.0
    }
   },
   {
@@ -5976,32 +6029,26 @@
    }
   },
   {
-   "owner": "LITTLE JAMES",
-   "player": "Tyler Warren",
-   "nfl": "IND",
-   "pos": "TE",
-   "gp": 8,
-   "points": 77.6,
+   "owner": "BUBBA",
+   "player": "Will Reichard",
+   "nfl": "MIN",
+   "pos": "K",
+   "gp": 10,
+   "points": 77.0,
    "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 6.0,
-    "Rush TD": 1.0,
-    "Receptions": 47.0,
-    "Rec Yds": 375.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
+    "FG 0-19": 0.0,
+    "FG 20-29": 2.0,
+    "FG 30-39": 3.0,
+    "FG 40-49": 6.0,
+    "FG 50+": 4.0,
+    "PAT": 18.0
    },
    "pts_by_cat": {
-    "Rush Yds": 0.6,
-    "Rush TD": 6.0,
-    "Receptions": 23.5,
-    "Rec Yds": 37.5,
-    "Rec TD": 12.0,
-    "Fumbles Lost": -2.0
+    "FG 20-29": 6.0,
+    "FG 30-39": 9.0,
+    "FG 40-49": 24.0,
+    "FG 50+": 20.0,
+    "PAT": 18.0
    }
   },
   {
@@ -6238,29 +6285,6 @@
    }
   },
   {
-   "owner": "BUBBA",
-   "player": "Will Reichard",
-   "nfl": "MIN",
-   "pos": "K",
-   "gp": 9,
-   "points": 71.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 2.0,
-    "FG 30-39": 3.0,
-    "FG 40-49": 6.0,
-    "FG 50+": 3.0,
-    "PAT": 17.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 6.0,
-    "FG 30-39": 9.0,
-    "FG 40-49": 24.0,
-    "FG 50+": 15.0,
-    "PAT": 17.0
-   }
-  },
-  {
    "owner": "POPPY",
    "player": "Jason Myers",
    "nfl": "SEA",
@@ -6304,30 +6328,6 @@
     "Def INT": 22.0,
     "Fum Rec": 10.0,
     "Blocked Kick": 2.0
-   }
-  },
-  {
-   "owner": "DUANE",
-   "player": "Evan McPherson",
-   "nfl": "CIN",
-   "pos": "K",
-   "gp": 7,
-   "points": 70.0,
-   "stats": {
-    "FG 0-19": 1.0,
-    "FG 20-29": 1.0,
-    "FG 30-39": 2.0,
-    "FG 40-49": 5.0,
-    "FG 50+": 4.0,
-    "PAT": 18.0
-   },
-   "pts_by_cat": {
-    "FG 0-19": 3.0,
-    "FG 20-29": 3.0,
-    "FG 30-39": 6.0,
-    "FG 40-49": 20.0,
-    "FG 50+": 20.0,
-    "PAT": 18.0
    }
   },
   {
@@ -6514,6 +6514,29 @@
    }
   },
   {
+   "owner": "LITTLE JAMES",
+   "player": "Commanders",
+   "nfl": "WAS",
+   "pos": "DEF",
+   "gp": 9,
+   "points": 63.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 17.0,
+    "Safety": 0.0,
+    "Def INT": 10.0,
+    "Fum Rec": 7.0,
+    "Def TD": 2.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 17.0,
+    "Def INT": 20.0,
+    "Fum Rec": 14.0,
+    "Def TD": 12.0
+   }
+  },
+  {
    "owner": "BUBBA",
    "player": "Justin Herbert",
    "nfl": "LAC",
@@ -6567,6 +6590,56 @@
     "Receptions": 13.0,
     "Rec Yds": 23.4,
     "Rec TD": 6.0
+   }
+  },
+  {
+   "owner": "JAMES",
+   "player": "Mike Gesicki",
+   "nfl": "CIN",
+   "pos": "TE",
+   "gp": 11,
+   "points": 59.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 19.0,
+    "Rec Yds": 256.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 9.5,
+    "Rec Yds": 25.6,
+    "Rec TD": 24.0
+   }
+  },
+  {
+   "owner": "STEVE",
+   "player": "Vikings",
+   "nfl": "MIN",
+   "pos": "DEF",
+   "gp": 10,
+   "points": 58.0,
+   "stats": {
+    "Blocked Kick": 1.0,
+    "Sacks": 26.0,
+    "Safety": 0.0,
+    "Def INT": 9.0,
+    "Fum Rec": 3.0,
+    "Def TD": 0.0,
+    "Def Return TD": 1.0
+   },
+   "pts_by_cat": {
+    "Sacks": 26.0,
+    "Def INT": 18.0,
+    "Fum Rec": 6.0,
+    "Blocked Kick": 2.0,
+    "Def Return TD": 6.0
    }
   },
   {
@@ -6668,29 +6741,6 @@
     "FG 40-49": 4.0,
     "FG 50+": 5.0,
     "PAT": 27.0
-   }
-  },
-  {
-   "owner": "LITTLE JAMES",
-   "player": "Commanders",
-   "nfl": "WAS",
-   "pos": "DEF",
-   "gp": 8,
-   "points": 57.0,
-   "stats": {
-    "Blocked Kick": 0.0,
-    "Sacks": 15.0,
-    "Safety": 0.0,
-    "Def INT": 9.0,
-    "Fum Rec": 6.0,
-    "Def TD": 2.0,
-    "Def Return TD": 0.0
-   },
-   "pts_by_cat": {
-    "Sacks": 15.0,
-    "Def INT": 18.0,
-    "Fum Rec": 12.0,
-    "Def TD": 12.0
    }
   },
   {
@@ -6821,29 +6871,6 @@
    }
   },
   {
-   "owner": "STEVE",
-   "player": "Vikings",
-   "nfl": "MIN",
-   "pos": "DEF",
-   "gp": 9,
-   "points": 52.0,
-   "stats": {
-    "Blocked Kick": 0.0,
-    "Sacks": 22.0,
-    "Safety": 0.0,
-    "Def INT": 9.0,
-    "Fum Rec": 3.0,
-    "Def TD": 0.0,
-    "Def Return TD": 1.0
-   },
-   "pts_by_cat": {
-    "Sacks": 22.0,
-    "Def INT": 18.0,
-    "Fum Rec": 6.0,
-    "Def Return TD": 6.0
-   }
-  },
-  {
    "owner": "LITTLE DUANE",
    "player": "Bears",
    "nfl": "CHI",
@@ -6865,32 +6892,6 @@
     "Fum Rec": 4.0,
     "Def TD": 6.0,
     "Safety": 2.0
-   }
-  },
-  {
-   "owner": "JAMES",
-   "player": "Mike Gesicki",
-   "nfl": "CIN",
-   "pos": "TE",
-   "gp": 10,
-   "points": 51.5,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 18.0,
-    "Rec Yds": 245.0,
-    "Rec TD": 3.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 9.0,
-    "Rec Yds": 24.5,
-    "Rec TD": 18.0
    }
   },
   {
@@ -7390,6 +7391,63 @@
    }
   },
   {
+   "owner": "STEVE",
+   "player": "Anthony Richardson Sr.",
+   "nfl": "IND",
+   "pos": "QB",
+   "gp": 2,
+   "points": 36.82,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 348.0,
+    "Pass TD": 1.0,
+    "Pass INT": 4.0,
+    "Rush Yds": 129.0,
+    "Rush TD": 2.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 13.92,
+    "Pass TD": 4.0,
+    "Pass INT": -4.0,
+    "Rush Yds": 12.9,
+    "Rush TD": 12.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "DUANE",
+   "player": "Jacory Croskey-Merritt",
+   "nfl": "WAS",
+   "pos": "RB",
+   "gp": 3,
+   "points": 36.0,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 292.0,
+    "Rush TD": 1.0,
+    "Receptions": 2.0,
+    "Rec Yds": 18.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 29.2,
+    "Rush TD": 6.0,
+    "Receptions": 1.0,
+    "Rec Yds": 1.8,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
    "owner": "LITTLE JAMES",
    "player": "Texans",
    "nfl": "HOU",
@@ -7560,6 +7618,33 @@
     "Rush TD": 12.0,
     "Receptions": 0.5,
     "Rec Yds": 0.4
+   }
+  },
+  {
+   "owner": "JACK",
+   "player": "Austin Ekeler",
+   "nfl": "WAS",
+   "pos": "RB",
+   "gp": 6,
+   "points": 32.3,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 157.0,
+    "Rush TD": 1.0,
+    "Receptions": 10.0,
+    "Rec Yds": 56.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 15.7,
+    "Rush TD": 6.0,
+    "Receptions": 5.0,
+    "Rec Yds": 5.6
    }
   },
   {
@@ -7765,33 +7850,6 @@
     "Receptions": 6.5,
     "Rec Yds": 17.3,
     "Rec TD": 6.0
-   }
-  },
-  {
-   "owner": "JACK",
-   "player": "Austin Ekeler",
-   "nfl": "WAS",
-   "pos": "RB",
-   "gp": 5,
-   "points": 29.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 148.0,
-    "Rush TD": 1.0,
-    "Receptions": 9.0,
-    "Rec Yds": 40.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 14.8,
-    "Rush TD": 6.0,
-    "Receptions": 4.5,
-    "Rec Yds": 4.0
    }
   },
   {
@@ -8134,6 +8192,32 @@
     "Def INT": 4.0,
     "Fum Rec": 6.0,
     "Safety": 2.0
+   }
+  },
+  {
+   "owner": "STEVE",
+   "player": "T.J. Hockenson",
+   "nfl": "MIN",
+   "pos": "TE",
+   "gp": 3,
+   "points": 23.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 16.0,
+    "Rec Yds": 177.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 8.0,
+    "Rec Yds": 17.7,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -8635,31 +8719,6 @@
    }
   },
   {
-   "owner": "STEVE",
-   "player": "T.J. Hockenson",
-   "nfl": "MIN",
-   "pos": "TE",
-   "gp": 2,
-   "points": 17.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 10.0,
-    "Rec Yds": 123.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 5.0,
-    "Rec Yds": 12.3
-   }
-  },
-  {
    "owner": "LITTLE DUANE",
    "player": "Aaron Rodgers",
    "nfl": "PIT",
@@ -8734,32 +8793,6 @@
    }
   },
   {
-   "owner": "STEVE",
-   "player": "Anthony Richardson Sr.",
-   "nfl": "IND",
-   "pos": "QB",
-   "gp": 1,
-   "points": 16.4,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 145.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 46.0,
-    "Rush TD": 1.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 5.8,
-    "Rush Yds": 4.6,
-    "Rush TD": 6.0
-   }
-  },
-  {
    "owner": "MASON",
    "player": "Carnell Tate",
    "nfl": "TEN",
@@ -8804,33 +8837,6 @@
     "FG 20-29": 3.0,
     "FG 40-49": 8.0,
     "PAT": 5.0
-   }
-  },
-  {
-   "owner": "DUANE",
-   "player": "Jacory Croskey-Merritt",
-   "nfl": "WAS",
-   "pos": "RB",
-   "gp": 2,
-   "points": 15.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 164.0,
-    "Rush TD": 0.0,
-    "Receptions": 1.0,
-    "Rec Yds": 4.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 16.4,
-    "Receptions": 0.5,
-    "Rec Yds": 0.4,
-    "Fumbles Lost": -2.0
    }
   },
   {
