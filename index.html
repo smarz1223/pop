@@ -130,6 +130,24 @@ td.dv.lead{text-align:right}
 .dvbar.neg{right:50%;background:var(--bad)}
 .dvc.lead .dvbar.neg{right:0}
 td.dv small{color:var(--dim);margin-left:5px}
+/* Rulebook */
+.rules{max-width:1040px}
+.rule-sec{background:var(--shell);border:1px solid var(--rule);border-radius:6px;padding:20px 22px;margin:0 0 18px;scroll-margin-top:12px}
+.rule-sec h3{margin:0 0 12px;display:flex;align-items:baseline;gap:12px}
+.rule-sec h3 .n{font-size:18px;color:#fff;background:var(--basil);border-radius:4px;padding:3px 9px 2px;line-height:1}
+.rule-sec h4{font-family:var(--display);font-weight:700;font-size:19px;margin:18px 0 6px}
+.rule-sec ul{margin:6px 0 0;padding-left:20px}.rule-sec li{margin:5px 0;max-width:72ch}
+.rule-sec p{margin:6px 0;max-width:72ch}
+.pool{display:flex;flex-wrap:wrap;gap:28px;margin:4px 0 14px}
+.slots{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.slot{font-family:var(--display);font-weight:800;font-size:18px;min-width:52px;text-align:center;padding:8px 10px;border-radius:5px;background:var(--ink);color:#fff}
+.slot.flex{background:var(--flag-r)}
+.slot.bench{background:var(--shell2);color:var(--ink);border:1px dashed var(--rule)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;align-items:start}
+.two .tbl table{font-size:14px}
+.kv td.l:first-child{width:42%;color:var(--dim)}
+.rules .tbl td.l{white-space:normal}
+@media (max-width:560px){.kv td.l:first-child{width:34%}.rule-sec{padding:16px 14px}}
 footer{border-top:1px solid var(--rule);color:var(--dim);font-size:14px;padding:18px 0 30px}
 
 @media (max-width:640px){
@@ -157,7 +175,7 @@ footer{border-top:1px solid var(--rule);color:var(--dim);font-size:14px;padding:
 <footer><div class="wrap" id="foot"></div></footer>
 
 <script>
-const PAGES=[["standings","Standings"],["weekly","Weekly"],["categories","Stat Categories"],["positions","Positions"],["teams","Teams"],["history","League History"]];
+const PAGES=[["standings","Standings"],["weekly","Weekly"],["categories","Stat Categories"],["positions","Positions"],["teams","Teams"],["history","League History"],["rules","Rulebook"]];
 const POS=["QB","RB","WR","TE","K","DEF"];
 const GROUPS=["Passing","Rushing","Receiving","Misc Offense","Kicking","Defense"];
 const SERIES=["#CE2B37","#E8A33D","#3E3A33","#B8AA8E","#7A1F2B","#5F7F8C"];
@@ -240,7 +258,7 @@ function show(p){
   document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.p==p));
   document.querySelectorAll("section.page").forEach(s=>s.classList.toggle("on",s.id=="p-"+p));
   history.replaceState(null,"","#"+p);
-  if(!rendered[p]){rendered[p]=1;({standings:rStandings,weekly:rWeekly,categories:rCategories,positions:rPositions,teams:rTeams,history:rHistory})[p]()}
+  if(!rendered[p]){rendered[p]=1;({standings:rStandings,weekly:rWeekly,categories:rCategories,positions:rPositions,teams:rTeams,history:rHistory,rules:rRules})[p]()}
 }
 const regWeeks=()=>[...new Set(D.weekly.map(w=>w.week))].sort((a,b)=>a-b);
 
@@ -384,6 +402,58 @@ function rTeams(){
   };
   draw(teams[0]);
   bindPicker("tmPick",t=>{draw(t);document.querySelectorAll("#tmPick button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v==t))});
+}
+
+/* ---------------- Rulebook ---------------- */
+function rRules(){
+  const sc=(rows)=>`<div class="tbl"><table><thead><tr><th class="l">Stat</th><th>Points</th></tr></thead><tbody>${rows.map(([a,b])=>`<tr><td class="l">${a}</td><td><b>${b}</b></td></tr>`).join("")}</tbody></table></div>`;
+  const kv=(rows)=>`<div class="tbl kv"><table><tbody>${rows.map(([a,b])=>`<tr><td class="l">${a}</td><td class="l"><b>${b}</b></td></tr>`).join("")}</tbody></table></div>`;
+  const slot=(n,l,c="")=>Array.from({length:n},()=>`<div class="slot ${c}">${l}</div>`).join("");
+  const pay=[["Champion",170,"Decided in the championship, week 17"],["Runner-up",50,"Decided in the championship, week 17"],["Toilet Bowl Champion",20,"Decided at the end of the consolation bracket"]];
+  const fee=20, teams=D.owners.length, pool=fee*teams, paid=pay.reduce((a,p)=>a+p[1],0);
+  $("#p-rules").innerHTML=`<div class="rules"><h2>Rulebook</h2><p class="lede">Official Pop Never Played rules for the ${D.season}-${D.season+1} season.</p>
+  ${picker("rJump",[["r1","League & payouts"],["r2","Lineup"],["r3","Format & playoffs"],["r4","Waivers & trades"],["r5","Scoring"]],"")}
+
+  <div class="rule-sec" id="r1"><h3><span class="n">1</span>League and payouts</h3>
+   <div class="pool"><div class="kpi"><b>$${fee}</b><span>Fee per team</span></div><div class="kpi"><b>$${pool.toLocaleString()}</b><span>Total prize pool, ${teams} teams</span></div></div>
+   <div class="tbl"><table><thead><tr><th class="l">Payout</th><th>Amount</th><th class="l">Status</th></tr></thead><tbody>
+    ${pay.map(p=>`<tr><td class="l team">${p[0]}</td><td><b>$${p[1].toLocaleString()}</b></td><td class="l muted">${p[2]}</td></tr>`).join("")}
+    <tr class="pin-bot"><td class="l"><b>Total</b></td><td><b>$${paid.toLocaleString()}</b></td><td></td></tr></tbody></table></div>
+   <p>The <b>Toilet Bowl</b> is for the six teams that miss the playoffs. Its winner takes 7th place overall and the $20 prize.</p>
+   <h4>League settings</h4>
+   ${kv([["Platform","Yahoo Fantasy Football (league ID 163611)"],["Teams","12, head-to-head, no divisions"],["Draft","Offline draft, Mon Sep 7, 2026, 8:34 PM ET"]])}</div>
+
+  <div class="rule-sec" id="r2"><h3><span class="n">2</span>Roster and starting lineup</h3>
+   <p>Each team starts 9 players every week:</p>
+   <div class="slots">${slot(1,"QB")}${slot(2,"RB")}${slot(2,"WR")}${slot(1,"TE")}${slot(1,"W/R/T","flex")}${slot(1,"K")}${slot(1,"DEF")}</div>
+   <div class="slots">${slot(6,"BN","bench")}${slot(3,"IR","bench")}</div>
+   <ul><li><b>W/R/T (flex):</b> RB, WR, or TE.</li><li><b>Bench:</b> 6 spots. <b>Injured Reserve:</b> 3 spots.</li>
+   <li>Injured players can be added straight to an IR spot from waivers or free agency.</li></ul></div>
+
+  <div class="rule-sec" id="r3"><h3><span class="n">3</span>Weekly format and playoffs</h3><ul>
+   <li><b>Weekly format:</b> simple head-to-head. Each week is one matchup, win or lose. There is no median game and no second opponent.</li>
+   <li><b>Regular season:</b> weeks 1 to ${D.reg_season_weeks}.</li>
+   <li><b>Playoffs:</b> weeks ${D.playoff_weeks[0]} to ${D.playoff_weeks[D.playoff_weeks.length-1]} (the final week ends Monday, Jan 4). <b>6 teams</b> qualify and the <b>top 2 seeds get a bye</b>. Teams are <b>reseeded</b> each round.</li>
+   <li><b>Standings tiebreaker:</b> total points for.</li>
+   <li><b>Playoff matchup tie:</b> the team with the better regular season record against that opponent advances.</li>
+   <li>Fractional and negative points both count.</li></ul></div>
+
+  <div class="rule-sec" id="r4"><h3><span class="n">4</span>Waivers and trades</h3>
+   <h4>Waivers</h4><ul>
+   <li>Waiver type is a <b>continual rolling list</b>. A claim processes after a <b>1 day</b> waiver period, and weekly waivers run on <b>Tuesday</b>.</li>
+   <li>Players dropped after the draft follow the same waiver rules.</li>
+   <li>There is no limit on adds or claims, per week or for the season.</li></ul>
+   <h4>Trades</h4><ul>
+   <li>The <b>commissioner reviews</b> every trade, and a trade can be rejected within <b>2 days</b>.</li>
+   <li>Trades end <b>Nov 28, 2026</b>. There is no limit on the number of trades.</li>
+   <li>Draft picks <b>cannot</b> be traded.</li></ul></div>
+
+  <div class="rule-sec" id="r5"><h3><span class="n">5</span>Scoring</h3><div class="two">
+   ${sc([["Passing yards","1 per 25 yds"],["Passing TD","4"],["Interception","-1"],["Rushing yards","1 per 10 yds"],["Rushing TD","6"],["Reception","0.5"],["Receiving yards","1 per 10 yds"],["Receiving TD","6"],["Return TD","6"],["2-point conversion","2"],["Fumble lost","-2"],["Offensive fumble return TD","6"]])}
+   <div>${sc([["FG 0-19 yds","3"],["FG 20-29 yds","3"],["FG 30-39 yds","3"],["FG 40-49 yds","4"],["FG 50+ yds","5"],["PAT made","1"]])}<p class="note">There is no penalty for a missed field goal.</p></div>
+   ${sc([["Sack","1"],["Interception","2"],["Fumble recovery","2"],["Touchdown","6"],["Safety","2"],["Blocked kick","2"],["Kick or punt return TD","6"],["Extra point returned","2"],["0 pts allowed","10"],["1-6 pts allowed","7"],["7-13 pts allowed","4"],["14-20 pts allowed","1"],["21-27 pts allowed","0"],["28-34 pts allowed","-1"],["35+ pts allowed","-4"]])}</div>
+   <p class="note">Offense, kicker, and defense/special teams scoring, left to right.</p></div></div>`;
+  bindPicker("rJump",id=>document.getElementById(id).scrollIntoView({behavior:"smooth"}));
 }
 
 /* ---------------- History ---------------- */
